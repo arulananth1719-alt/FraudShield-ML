@@ -152,8 +152,6 @@ These visualizations provide additional insights into the classification perform
 
 The dataset is stored separately and is not included in the GitHub repository.
 
-### Project Structure
-
 FraudShield-ML/
 
 Credit_Card_Fraud_Detection.ipynb
