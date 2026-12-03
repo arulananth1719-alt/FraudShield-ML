@@ -68,16 +68,13 @@ The actual evaluation results are available in the Jupyter Notebook.
 
 Project Structure
 
-FraudShield-ML/
-│
-├── data/
-│   └── creditcard.csv.zip
-│
-├── Credit_Card_Fraud_Detection.ipynb
-│
-├── README.md
-│
-└── .gitignore
+FraudShield-ML
+
+- data
+- creditcard.csv.zip
+- Credit_Card_Fraud_Detection.ipynb
+- README.md
+- .gitignore
 
 Future Improvements
 
