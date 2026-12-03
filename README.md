@@ -24,16 +24,13 @@ This project uses machine learning to identify suspicious transactions and disti
 
 Dataset
 
-The project uses a credit card transaction dataset containing two classes:
+The dataset used in this project is the Credit Card Fraud Detection dataset available on Kaggle.
 
-- Class 0: Legitimate transactions
-- Class 1: Fraudulent transactions
+Source: "Kaggle - Credit Card Fraud Detection" (https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
 
-The dataset is highly imbalanced, with legitimate transactions significantly outnumbering fraudulent transactions.
+The dataset contains anonymized credit card transactions labelled as legitimate or fraudulent.
 
-To address this, random undersampling is performed by selecting 492 legitimate transactions to match the 492 fraudulent transactions.
-
-This creates a balanced dataset of 984 transactions for model training and evaluation.
+The dataset is not included in this repository due to its large file size. Download it from the source link above before running the notebook.
 
  Project Workflow
 
