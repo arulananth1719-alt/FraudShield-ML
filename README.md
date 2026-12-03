@@ -1,20 +1,20 @@
-FraudShield-ML
+# FraudShield-ML
 
 Credit Card Fraud Detection using Machine Learning
 
- Overview
+## Overview
 
 FraudShield-ML is a machine learning project developed to identify fraudulent credit card transactions using Logistic Regression.
 
 The project analyses transaction data, handles class imbalance through random undersampling, and classifies transactions as legitimate or fraudulent.
 
- Problem Statement
+### Problem Statement
 
 Credit card fraud is a major concern in digital financial transactions. Detecting fraudulent activities is challenging because legitimate transactions significantly outnumber fraudulent transactions.
 
 This project uses machine learning to identify suspicious transactions and distinguish fraudulent activities from normal transactions.
 
- Technologies Used
+ ## Technologies Used
 
 - Python – Programming language
 - Pandas – Data loading and manipulation
@@ -22,7 +22,7 @@ This project uses machine learning to identify suspicious transactions and disti
 - Scikit-learn – Machine learning and model evaluation
 - Google Colab – Development environment
 
-Dataset
+## Dataset
 
 The dataset used in this project is the Credit Card Fraud Detection dataset available on Kaggle.
 
@@ -32,7 +32,7 @@ The dataset contains anonymized credit card transactions labelled as legitimate 
 
 The dataset is not included in this repository due to its large file size. Download it from the source link above before running the notebook.
 
- Project Workflow
+## Project Workflow
 
 1. Data Loading: Load the credit card transaction dataset using Pandas.
 2. Data Exploration: Examine dataset information, missing values and statistical measures.
@@ -42,10 +42,9 @@ The dataset is not included in this repository due to its large file size. Downl
 6. Train-Test Split: Divide the balanced dataset into 80% training data and 20% testing data.
 7. Model Training: Train a Logistic Regression classifier using Scikit-learn.
 8. Model Evaluation: Evaluate the model using training and testing accuracy.
-
 Machine Learning Algorithm
 
-Logistic Regression
+### Logistic Regression
 
 Logistic Regression is a supervised machine learning algorithm used for binary classification.
 
@@ -54,7 +53,7 @@ In this project, it predicts whether a credit card transaction is:
 - Legitimate
 - Fraudulent
 
-Model Evaluation
+## Model Evaluation
 
 The model performance is evaluated using:
 
@@ -63,7 +62,7 @@ The model performance is evaluated using:
 
 The actual evaluation results are available in the Jupyter Notebook.
 
-Project Structure
+### Project Structure
 
 FraudShield-ML
 
@@ -73,7 +72,7 @@ FraudShield-ML
 - README.md
 - .gitignore
 
-Future Improvements
+## Future Improvements
 
 - Experiment with additional classification algorithms such as Random Forest.
 - Explore advanced techniques for handling imbalanced datasets.
@@ -81,7 +80,7 @@ Future Improvements
 - Develop an interactive interface for fraud detection.
 - Improve model performance through feature scaling and hyperparameter tuning.
 
-Project Information
+### Project Information
 
 - Project Name: FraudShield-ML
 - Domain: Machine Learning
