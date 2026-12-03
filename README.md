@@ -152,6 +152,11 @@ These visualizations provide additional insights into the classification perform
 
 The dataset is stored separately and is not included in the GitHub repository.
 
+## FraudShield-ML/
+Credit_Card_Fraud_Detection (3).ipynb
+README.md
+.gitignore
+
 ### Future Improvements
 
 * Experiment with advanced classification algorithms such as Random Forest and XGBoost.
